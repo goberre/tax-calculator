@@ -1,17 +1,25 @@
 {
-  "name": "webtool-pilot",
+  "name": "tax-calculator",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "npm run blog:infographics && next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "blog:setup": "python3 -m venv scripts/blog-autogen/.venv && scripts/blog-autogen/.venv/bin/pip install -r scripts/blog-autogen/requirements.txt",
+    "blog:from-naver": "scripts/blog-autogen/.venv/bin/python scripts/blog-autogen/main.py",
+    "blog:infographics": "node scripts/generate-blog-infographics.mjs"
   },
   "dependencies": {
+    "gray-matter": "^4.0.3",
+    "html-to-image": "^1.11.13",
     "next": "16.2.10",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-markdown": "^10.1.0",
+    "recharts": "^3.9.2",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="24" fill="#EFF6FF"/>
+  <rect x="32" y="32" width="896" height="476" rx="20" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="48" y="48" width="864" height="4" rx="2" fill="#3182F6"/>
+  <text x="480" y="92" text-anchor="middle" fill="#3182F6" font-family="system-ui,sans-serif" font-size="24" font-weight="700">아르바이트 유형별 세금</text>
+
+  <rect x="64" y="120" width="260" height="200" rx="14" fill="#DBEAFE"/>
+  <text x="194" y="160" text-anchor="middle" fill="#1D4ED8" font-family="system-ui,sans-serif" font-size="18" font-weight="700">외주·용역</text>
+  <text x="194" y="210" text-anchor="middle" fill="#374151" font-size="18">3.3%</text>
+  <text x="194" y="260" text-anchor="middle" fill="#6B7280" font-size="16">사업소득</text>
+  <rect x="350" y="120" width="260" height="200" rx="14" fill="#DBEAFE"/>
+  <text x="480" y="160" text-anchor="middle" fill="#1D4ED8" font-family="system-ui,sans-serif" font-size="18" font-weight="700">근로계약</text>
+  <text x="480" y="210" text-anchor="middle" fill="#374151" font-size="18">4대보험</text>
+  <text x="480" y="260" text-anchor="middle" fill="#6B7280" font-size="16">+ 소득세</text>
+  <rect x="636" y="120" width="260" height="200" rx="14" fill="#DBEAFE"/>
+  <text x="766" y="160" text-anchor="middle" fill="#1D4ED8" font-family="system-ui,sans-serif" font-size="18" font-weight="700">일용근로</text>
+  <text x="766" y="210" text-anchor="middle" fill="#374151" font-size="18">3.3%</text>
+  <text x="766" y="260" text-anchor="middle" fill="#6B7280" font-size="16">단기·일용</text>
+  <rect x="64" y="340" width="832" height="52" rx="12" fill="#EFF6FF"/>
+  <text x="480" y="374" text-anchor="middle" fill="#2563EB" font-family="system-ui,sans-serif" font-size="18" font-weight="600">계약서·지급명으로 유형 확인</text>
+  <text x="480" y="510" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="16">tax.brand.com · 2026</text>
+</svg>

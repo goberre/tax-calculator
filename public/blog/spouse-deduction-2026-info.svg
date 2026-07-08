@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="24" fill="#FFF1F2"/>
+  <rect x="32" y="32" width="896" height="476" rx="20" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="48" y="48" width="864" height="4" rx="2" fill="#E11D48"/>
+  <text x="480" y="92" text-anchor="middle" fill="#E11D48" font-family="system-ui,sans-serif" font-size="24" font-weight="700">맞벌이 배우자 인적공제 조건</text>
+
+  <rect x="64" y="120" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#FFE4E6"/>
+  <text x="96" y="156" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">직장인 배우자</text>
+  <text x="864" y="156" text-anchor="end" fill="#E11D48" font-family="system-ui,sans-serif" font-size="24" font-weight="700">연봉 500만 이하</text>
+  <rect x="64" y="178" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#FFE4E6"/>
+  <text x="96" y="214" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">500만 초과</text>
+  <text x="864" y="214" text-anchor="end" fill="#BE123C" font-family="system-ui,sans-serif" font-size="20" font-weight="600">공제 불가</text>
+  <rect x="64" y="236" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#FFE4E6"/>
+  <text x="96" y="272" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">사업자 배우자</text>
+  <text x="864" y="272" text-anchor="end" fill="#E11D48" font-family="system-ui,sans-serif" font-size="24" font-weight="700">순익 100만 이하</text>
+  <rect x="64" y="294" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#FFE4E6"/>
+  <text x="96" y="330" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">순익 100만 초과</text>
+  <text x="864" y="330" text-anchor="end" fill="#BE123C" font-family="system-ui,sans-serif" font-size="20" font-weight="600">공제 불가 (매출 무관)</text>
+  <rect x="64" y="352" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#FFE4E6"/>
+  <text x="96" y="388" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">인적공제 금액</text>
+  <text x="864" y="388" text-anchor="end" fill="#E11D48" font-family="system-ui,sans-serif" font-size="24" font-weight="700">150만원/인</text>
+  <text x="480" y="510" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="16">tax.brand.com · 2026</text>
+</svg>

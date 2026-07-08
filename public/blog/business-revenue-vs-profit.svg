@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="24" fill="#FFFBEB"/>
+  <rect x="32" y="32" width="896" height="476" rx="20" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="48" y="48" width="864" height="4" rx="2" fill="#D97706"/>
+  <text x="480" y="92" text-anchor="middle" fill="#D97706" font-family="system-ui,sans-serif" font-size="24" font-weight="700">종합소득세 — 매출 vs 순익</text>
+
+  <rect x="64" y="120" width="400" height="280" rx="16" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text x="264" y="160" text-anchor="middle" fill="#92400E" font-family="system-ui,sans-serif" font-size="22" font-weight="700">매출 5,000만</text>
+  <text x="264" y="220" text-anchor="middle" fill="#6B7280" font-family="system-ui,sans-serif" font-size="18">경비 3,500만</text>
+  <text x="264" y="300" text-anchor="middle" fill="#D97706" font-family="system-ui,sans-serif" font-size="32" font-weight="700">순익 1,500만</text>
+  <text x="264" y="360" text-anchor="middle" fill="#374151" font-family="system-ui,sans-serif" font-size="18">← 과세 기준</text>
+  <rect x="496" y="120" width="400" height="280" rx="16" fill="#FFFFFF" stroke="#FDE68A"/>
+  <text x="696" y="170" text-anchor="middle" fill="#92400E" font-family="system-ui,sans-serif" font-size="20" font-weight="700">매출만 입력하면</text>
+  <text x="696" y="220" text-anchor="middle" fill="#6B7280" font-family="system-ui,sans-serif" font-size="18">경비율 추정</text>
+  <text x="696" y="280" text-anchor="middle" fill="#DC2626" font-family="system-ui,sans-serif" font-size="22" font-weight="700">세금 과다 추정</text>
+  <text x="696" y="340" text-anchor="middle" fill="#059669" font-family="system-ui,sans-serif" font-size="20" font-weight="600">순익 모드 권장</text>
+  <text x="480" y="510" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="16">tax.brand.com · 2026</text>
+</svg>

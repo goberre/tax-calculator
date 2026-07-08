@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="24" fill="#EFF6FF"/>
+  <rect x="32" y="32" width="896" height="476" rx="20" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="48" y="48" width="864" height="4" rx="2" fill="#3182F6"/>
+  <text x="480" y="92" text-anchor="middle" fill="#3182F6" font-family="system-ui,sans-serif" font-size="24" font-weight="700">연봉 5,000만원 공제 구조</text>
+
+  <rect x="64" y="120" width="832" height="52" rx="12" fill="#3182F6"/>
+  <text x="480" y="154" text-anchor="middle" fill="#FFF" font-family="system-ui,sans-serif" font-size="22" font-weight="700">세전 월급 약 417만원</text>
+  <rect x="64" y="188" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="96" y="224" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">4대보험 (합계)</text>
+  <text x="864" y="224" text-anchor="end" fill="#3182F6" font-family="system-ui,sans-serif" font-size="20" font-weight="600">약 41만원/월</text>
+  <rect x="64" y="246" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="96" y="282" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">소득세+지방세</text>
+  <text x="864" y="282" text-anchor="end" fill="#3182F6" font-family="system-ui,sans-serif" font-size="20" font-weight="600">약 25~35만 (조건별)</text>
+  <rect x="64" y="304" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="96" y="340" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">실수령 (추정)</text>
+  <text x="864" y="340" text-anchor="end" fill="#1D4ED8" font-family="system-ui,sans-serif" font-size="24" font-weight="700">약 340~350만/월</text>
+  <rect x="64" y="362" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="96" y="398" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">변수</text>
+  <text x="864" y="398" text-anchor="end" fill="#2563EB" font-family="system-ui,sans-serif" font-size="20" font-weight="600">자녀·배우자 공제</text>
+  <text x="480" y="510" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="16">tax.brand.com · 2026</text>
+</svg>

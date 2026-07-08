@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="24" fill="#F5F3FF"/>
+  <rect x="32" y="32" width="896" height="476" rx="20" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="48" y="48" width="864" height="4" rx="2" fill="#7C3AED"/>
+  <text x="480" y="92" text-anchor="middle" fill="#7C3AED" font-family="system-ui,sans-serif" font-size="24" font-weight="700">퇴사 후 프리랜서 — 달라지는 것</text>
+
+  <rect x="64" y="120" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#EDE9FE"/>
+  <text x="96" y="156" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">소득세</text>
+  <text x="864" y="156" text-anchor="end" fill="#7C3AED" font-family="system-ui,sans-serif" font-size="24" font-weight="700">근로소득세 → 3.3%</text>
+  <rect x="64" y="178" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#EDE9FE"/>
+  <text x="96" y="214" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">건강보험</text>
+  <text x="864" y="214" text-anchor="end" fill="#7C3AED" font-family="system-ui,sans-serif" font-size="20" font-weight="600">직장 → 지역 가입</text>
+  <rect x="64" y="236" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#EDE9FE"/>
+  <text x="96" y="272" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">고용보험</text>
+  <text x="864" y="272" text-anchor="end" fill="#7C3AED" font-family="system-ui,sans-serif" font-size="20" font-weight="600">0.9% → 없음</text>
+  <rect x="64" y="294" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#EDE9FE"/>
+  <text x="96" y="330" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">신고</text>
+  <text x="864" y="330" text-anchor="end" fill="#7C3AED" font-family="system-ui,sans-serif" font-size="20" font-weight="600">연말정산 → 5월 종소세</text>
+  <rect x="64" y="352" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#EDE9FE"/>
+  <text x="96" y="388" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">실업급여</text>
+  <text x="864" y="388" text-anchor="end" fill="#5B21B6" font-family="system-ui,sans-serif" font-size="20" font-weight="600">혜택 소멸</text>
+  <text x="480" y="510" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="16">tax.brand.com · 2026</text>
+</svg>

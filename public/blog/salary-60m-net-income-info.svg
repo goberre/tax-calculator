@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="24" fill="#EFF6FF"/>
+  <rect x="32" y="32" width="896" height="476" rx="20" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="48" y="48" width="864" height="4" rx="2" fill="#3182F6"/>
+  <text x="480" y="92" text-anchor="middle" fill="#3182F6" font-family="system-ui,sans-serif" font-size="24" font-weight="700">연봉 5,000 vs 6,000 비교</text>
+
+  <text x="240" y="130" text-anchor="middle" fill="#3182F6" font-family="system-ui,sans-serif" font-size="20" font-weight="700">연봉 5,000</text>
+  <text x="720" y="130" text-anchor="middle" fill="#3182F6" font-family="system-ui,sans-serif" font-size="20" font-weight="700">연봉 6,000</text>
+  <rect x="64" y="148" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="96" y="184" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">세전 월급</text>
+  <text x="864" y="184" text-anchor="end" fill="#3182F6" font-family="system-ui,sans-serif" font-size="20" font-weight="600">~417만  |  500만</text>
+  <rect x="64" y="206" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="96" y="242" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">4대보험</text>
+  <text x="864" y="242" text-anchor="end" fill="#3182F6" font-family="system-ui,sans-serif" font-size="20" font-weight="600">~41만  |  ~49만</text>
+  <rect x="64" y="264" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="96" y="300" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">소득세 구간</text>
+  <text x="864" y="300" text-anchor="end" fill="#3182F6" font-family="system-ui,sans-serif" font-size="20" font-weight="600">낮음  |  더 높음</text>
+  <rect x="64" y="322" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="96" y="358" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">실수령 차이</text>
+  <text x="864" y="358" text-anchor="end" fill="#1D4ED8" font-family="system-ui,sans-serif" font-size="24" font-weight="700">약 80~90만/월 (추정)</text>
+  <rect x="64" y="380" width="832" height="56" rx="12" fill="#FFFFFF" stroke="#DBEAFE"/>
+  <text x="96" y="416" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">7월 국민연금 상한</text>
+  <text x="864" y="416" text-anchor="end" fill="#2563EB" font-family="system-ui,sans-serif" font-size="20" font-weight="600">659만 (고소득 영향)</text>
+  <text x="480" y="510" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="16">tax.brand.com · 2026</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="24" fill="#F5F3FF"/>
+  <rect x="32" y="32" width="896" height="476" rx="20" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="48" y="48" width="864" height="4" rx="2" fill="#7C3AED"/>
+  <text x="480" y="92" text-anchor="middle" fill="#7C3AED" font-family="system-ui,sans-serif" font-size="24" font-weight="700">부업·N잡 세금 3단계</text>
+
+  <circle cx="120" cy="160" r="28" fill="#7C3AED"/><text x="120" y="168" text-anchor="middle" fill="#FFF" font-size="22" font-weight="700">1</text>
+  <text x="180" y="168" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">3.3% 원천징수 (사업소득)</text>
+  <circle cx="120" cy="240" r="28" fill="#7C3AED"/><text x="120" y="248" text-anchor="middle" fill="#FFF" font-size="22" font-weight="700">2</text>
+  <text x="180" y="248" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">5월 종소세 — 본업과 합산</text>
+  <circle cx="120" cy="320" r="28" fill="#7C3AED"/><text x="120" y="328" text-anchor="middle" fill="#FFF" font-size="22" font-weight="700">3</text>
+  <text x="180" y="328" fill="#374151" font-family="system-ui,sans-serif" font-size="20" font-weight="600">건강보험료 추후 인상 가능</text>
+  <rect x="64" y="380" width="832" height="52" rx="12" fill="#EDE9FE"/>
+  <text x="480" y="414" text-anchor="middle" fill="#5B21B6" font-family="system-ui,sans-serif" font-size="18" font-weight="600">지속적 부업 → 사업자등록 검토</text>
+  <text x="480" y="510" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="16">tax.brand.com · 2026</text>
+</svg>
