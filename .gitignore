@@ -37,6 +37,8 @@ yarn-error.log*
 # python venv (blog autogen)
 scripts/blog-autogen/.venv/
 scripts/blog-autogen/public/
+scripts/blog-autogen/__pycache__/
+**/__pycache__/
 
 # vercel
 .vercel
