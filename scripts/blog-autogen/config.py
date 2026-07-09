@@ -6,7 +6,7 @@ PUBLIC_BLOG_DIR = ROOT / "public" / "blog"
 ENV_FILE = ROOT / ".env"
 
 SITE_NAME = "2026 종합소득세·4대보험 실수령액 계산기"
-SITE_DOMAIN = "tax.brand.com"
+SITE_DOMAIN = "tax.ehfrhfo.com"
 
 CATEGORIES = ["프리랜서", "개인사업자", "직장인", "4대보험", "연말정산"]
 

@@ -60,7 +60,7 @@ def build_cover_svg(
   <circle cx="980" cy="470" r="110" fill="{style['soft']}"/>
   <circle cx="980" cy="470" r="72" fill="{style['accent']}" opacity="0.18"/>
   <text x="980" y="485" text-anchor="middle" fill="{style['accent']}" font-family="system-ui,sans-serif" font-size="54" font-weight="700">₩</text>
-  <text x="600" y="580" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="22">tax.brand.com · 2026 세금·보험 가이드</text>
+  <text x="600" y="580" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="22">tax.ehfrhfo.com · 2026 세금·보험 가이드</text>
 </svg>"""
 
 

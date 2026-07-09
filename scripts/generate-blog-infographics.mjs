@@ -29,7 +29,7 @@ function wrap(title, category, body) {
   <rect x="48" y="48" width="864" height="4" rx="2" fill="${s.accent}"/>
   <text x="480" y="92" text-anchor="middle" fill="${s.accent}" font-family="system-ui,sans-serif" font-size="24" font-weight="700">${esc(title)}</text>
 ${body}
-  <text x="480" y="510" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="16">tax.brand.com · 2026</text>
+  <text x="480" y="510" text-anchor="middle" fill="#9CA3AF" font-family="system-ui,sans-serif" font-size="16">tax.ehfrhfo.com · 2026</text>
 </svg>`;
 }
 

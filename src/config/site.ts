@@ -11,7 +11,7 @@ export const siteConfig = {
     "프리랜서 실수령액",
     "개인사업자 세금 계산",
   ],
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://tax.brand.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://tax.ehfrhfo.com",
   adsense: {
     clientId: process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID ?? "ca-pub-XXXXXXXXXXXXXXXX",
     adSlot: process.env.NEXT_PUBLIC_ADSENSE_AD_SLOT ?? "0000000000",

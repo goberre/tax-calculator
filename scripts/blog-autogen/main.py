@@ -137,7 +137,7 @@ def run(url: str, dry_run: bool = False) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="네이버 블로그 URL → tax.brand.com 마크다운 글 자동 생성",
+        description="네이버 블로그 URL → tax.ehfrhfo.com 마크다운 글 자동 생성",
     )
     parser.add_argument("url", nargs="?", help="네이버 블로그 글 URL")
     parser.add_argument("--dry-run", action="store_true", help="파일 저장 없이 미리보기")
