@@ -19,6 +19,23 @@ export const metadata: Metadata = {
     ...seoConfig.keywords.slice(0, 5),
   ],
   alternates: { canonical: "/blog" },
+  openGraph: {
+    type: "website",
+    locale: seoConfig.locale,
+    url: `${siteConfig.url}/blog`,
+    siteName: seoConfig.siteName,
+    title: "세금·보험 가이드 | 종소세·4대보험 정보",
+    description:
+      "2026년 종합소득세, 4대보험, 프리랜서·개인사업자·직장인 실수령액 관련 세무·보험 정보",
+    images: [{ url: seoConfig.ogImage, width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "세금·보험 가이드",
+    description:
+      "2026년 종합소득세, 4대보험, 프리랜서·개인사업자·직장인 실수령액 관련 정보",
+    images: [seoConfig.ogImage],
+  },
 };
 
 const CATEGORY_COLORS: Record<string, string> = {

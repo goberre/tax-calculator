@@ -209,6 +209,66 @@ ${row(236, "자녀 3명", "95만원", "#E11D48", "#FFE4E6")}
 ${row(294, "4명 이상", "+40만/인 추가", "#E11D48", "#FFE4E6")}
 ${row(352, "인적공제 (별도)", "150만/인 (소득공제)", "#BE123C", "#FFE4E6", true)}`,
   },
+  {
+    slug: "salary-to-hourly-2026",
+    category: "직장인",
+    title: "연봉 → 시급 환산 (209h)",
+    body: `
+${row(120, "연봉 5,000만", "시급 ~19,900원", "#3182F6", "#DBEAFE", true)}
+${row(178, "연봉 4,000만", "시급 ~15,900원", "#3182F6", "#DBEAFE")}
+${row(236, "공식", "연봉÷12÷209", "#3182F6", "#DBEAFE")}
+${row(294, "세후 시급", "4대보험·세금 별도", "#1D4ED8", "#DBEAFE")}
+${row(352, "계산", "pay.ehfrhfo.com", "#2563EB", "#DBEAFE", true)}`,
+  },
+  {
+    slug: "gross-vs-net-salary",
+    category: "직장인",
+    title: "세전 vs 세후 월급",
+    body: `
+  <rect x="64" y="120" width="400" height="280" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="264" y="170" text-anchor="middle" fill="#1D4ED8" font-size="22" font-weight="700">세전 월급</text>
+  <text x="264" y="240" text-anchor="middle" fill="#374151" font-size="28" font-weight="700">417만</text>
+  <text x="264" y="300" text-anchor="middle" fill="#6B7280" font-size="18">연봉 5,000만</text>
+  <rect x="496" y="120" width="400" height="280" rx="16" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="696" y="170" text-anchor="middle" fill="#059669" font-size="22" font-weight="700">세후 실수령</text>
+  <text x="696" y="240" text-anchor="middle" fill="#374151" font-size="28" font-weight="700">~350만</text>
+  <text x="696" y="300" text-anchor="middle" fill="#6B7280" font-size="18">4대보험·세금 공제</text>
+  <rect x="64" y="420" width="832" height="52" rx="12" fill="#DBEAFE"/>
+  <text x="480" y="454" text-anchor="middle" fill="#2563EB" font-size="18" font-weight="600">차이 ≈ 60~70만/월 (조건별)</text>`,
+  },
+  {
+    slug: "minimum-wage-net-income-tax",
+    category: "직장인",
+    title: "최저시급 실수령 (세후)",
+    body: `
+${row(120, "시급", "10,320원", "#3182F6", "#DBEAFE", true)}
+${row(178, "월급 (세전)", "약 215만", "#3182F6", "#DBEAFE")}
+${row(236, "4대보험·세금", "약 15~25만", "#3182F6", "#DBEAFE")}
+${row(294, "실수령 (추정)", "약 190~200만", "#1D4ED8", "#DBEAFE", true)}
+${row(352, "시급 환산", "pay.ehfrhfo.com", "#2563EB", "#DBEAFE")}`,
+  },
+  {
+    slug: "annual-50m-hourly-pay",
+    category: "직장인",
+    title: "연봉 5,000만 — 시급·실수령",
+    body: `
+${row(120, "연봉", "5,000만원", "#3182F6", "#DBEAFE", true)}
+${row(178, "환산 시급", "약 19,900원", "#3182F6", "#DBEAFE")}
+${row(236, "실수령 (월)", "약 340~350만", "#1D4ED8", "#DBEAFE", true)}
+${row(294, "4대보험", "약 41만/월", "#3182F6", "#DBEAFE")}
+${row(352, "시급 계산", "pay.ehfrhfo.com/annual", "#2563EB", "#DBEAFE")}`,
+  },
+  {
+    slug: "freelancer-hourly-vs-annual",
+    category: "프리랜서",
+    title: "프리랜서 — 시급 vs 연 환산",
+    body: `
+${row(120, "월 300만 (용역)", "시급 ~14,300원", "#7C3AED", "#EDE9FE", true)}
+${row(178, "3.3% 원천", "99,000원/월", "#7C3AED", "#EDE9FE")}
+${row(236, "4대보험 (지역)", "약 26만/월", "#7C3AED", "#EDE9FE")}
+${row(294, "실수령", "약 263~265만", "#5B21B6", "#EDE9FE", true)}
+${row(352, "시급 환산", "pay.ehfrhfo.com", "#6D28D9", "#EDE9FE")}`,
+  },
 ];
 
 fs.mkdirSync(OUT, { recursive: true });
