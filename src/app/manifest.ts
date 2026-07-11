@@ -6,7 +6,7 @@ export const dynamic = "force-static";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: seoConfig.siteName,
-    short_name: "돌고래 세금",
+    short_name: "Dolphin Tax",
     description: seoConfig.description,
     start_url: "/",
     display: "standalone",
