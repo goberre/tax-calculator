@@ -2,6 +2,7 @@
 
 # sibling pay site (separate git repo, kept here for one-folder workflow)
 /pay-calculator/
+/hub/
 
 # dependencies
 /node_modules
