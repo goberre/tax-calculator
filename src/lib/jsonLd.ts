@@ -32,63 +32,68 @@ export function buildJsonLdGraph(options: JsonLdOptions = {}) {
     });
   }
 
+  const graph: Record<string, unknown>[] = [
+    {
+      "@type": "WebSite",
+      "@id": `${url}/#website`,
+      url,
+      name: seoConfig.siteName,
+      description: seoConfig.description,
+      inLanguage: "ko-KR",
+      publisher: { "@id": `${url}/#organization` },
+    },
+    {
+      "@type": "Organization",
+      "@id": `${url}/#organization`,
+      name: seoConfig.siteName,
+      url,
+    },
+    {
+      "@type": "WebApplication",
+      "@id": `${pageUrl}#app`,
+      name: pageName,
+      url: pageUrl,
+      description: pageDescription,
+      applicationCategory: "FinanceApplication",
+      operatingSystem: "Any",
+      browserRequirements: "Requires JavaScript",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "KRW",
+      },
+      featureList: [
+        "프리랜서 3.3% 실수령액 계산",
+        "개인사업자 종합소득세 계산",
+        "근로소득자 4대보험 계산",
+        "자녀세액공제·배우자 공제",
+        "2026년 최신 4대보험 요율",
+      ],
+      inLanguage: "ko-KR",
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: breadcrumbItems,
+    },
+  ];
+
+  if (!options.path) {
+    graph.splice(3, 0, {
+      "@type": "FAQPage",
+      "@id": `${url}/#faq`,
+      mainEntity: faqItems.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    });
+  }
+
   return {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": `${url}/#website`,
-        url,
-        name: seoConfig.siteName,
-        description: seoConfig.description,
-        inLanguage: "ko-KR",
-        publisher: { "@id": `${url}/#organization` },
-      },
-      {
-        "@type": "Organization",
-        "@id": `${url}/#organization`,
-        name: seoConfig.siteName,
-        url,
-      },
-      {
-        "@type": "WebApplication",
-        "@id": `${pageUrl}#app`,
-        name: pageName,
-        url: pageUrl,
-        description: pageDescription,
-        applicationCategory: "FinanceApplication",
-        operatingSystem: "Any",
-        browserRequirements: "Requires JavaScript",
-        offers: {
-          "@type": "Offer",
-          price: "0",
-          priceCurrency: "KRW",
-        },
-        featureList: [
-          "프리랜서 3.3% 실수령액 계산",
-          "개인사업자 종합소득세 계산",
-          "근로소득자 4대보험 계산",
-          "자녀세액공제·배우자 공제",
-          "2026년 최신 4대보험 요율",
-        ],
-        inLanguage: "ko-KR",
-      },
-      {
-        "@type": "FAQPage",
-        "@id": `${url}/#faq`,
-        mainEntity: faqItems.map((item) => ({
-          "@type": "Question",
-          name: item.question,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: item.answer,
-          },
-        })),
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: breadcrumbItems,
-      },
-    ],
+    "@graph": graph,
   };
 }

@@ -636,6 +636,9 @@ export default function TaxCalculatorClient({
           <Link href="/blog" className="text-gray-500 hover:text-gray-700">
             세금·보험 가이드
           </Link>
+          <Link href="/privacy" className="text-gray-500 hover:text-gray-700">
+            개인정보처리방침
+          </Link>
         </nav>
         <p className="text-xs text-gray-400">
           © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
