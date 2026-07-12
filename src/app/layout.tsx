@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { brandUrls } from "@/config/brand";
 import { seoConfig } from "@/config/seo";
 import { isAdsenseConfigured, siteConfig } from "@/config/site";
 import "./globals.css";
@@ -87,6 +88,7 @@ export default function RootLayout({
     <html lang="ko">
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="home" href={brandUrls.hub} />
         {isAdsenseConfigured() && (
           <script
             async

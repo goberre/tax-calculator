@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npm run blog:infographics && next build",
+    "build": "npm run blog:infographics && node scripts/generate-sitemap.mjs && next build",
     "start": "next start",
     "lint": "eslint",
     "blog:setup": "python3 -m venv scripts/blog-autogen/.venv && scripts/blog-autogen/.venv/bin/pip install -r scripts/blog-autogen/requirements.txt",
